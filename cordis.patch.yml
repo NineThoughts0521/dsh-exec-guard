@@ -1,0 +1,28 @@
+# dsh-exec-guard 的挂载行。安装为 bundle 后由 loader 读取；
+# 所有阈值都走 config，改这里即可，不需要动代码。
+- insert:
+    - id: exec-guard
+      name: 'dsh-exec-guard'
+      config:
+        # ---- Wait guard ----
+        # 单次 wait_agent 上限；超出直接 deny 并给出引导。
+        waitAgentMaxMs: 180000
+        # 单次 job_output(wait=true) 上限；超出直接 deny。
+        jobOutputMaxMs: 120000
+        # 静默超过该毫秒数时，在遥测尾注里追加"可结合进程/日志状态判断"的引导。
+        silentWarnMs: 120000
+        # 连续空轮询达到该次数时，同上。
+        emptyPollWarnCount: 2
+        # 是否为绑定的重定向日志做 stat 探活。
+        logStatEnabled: true
+        # ---- Verify guard ----
+        # 两次全量/压测之间的最小间隔。
+        fullTestCooldownMs: 300000
+        # 只有上次全量耗时达到该值才算"重型"，避免误伤秒级跑完的小项目。
+        minFullTestDurationMs: 15000
+        # 冷却期内允许的改动文件数上限；超过则视为合理重跑，放行。
+        maxEditedFilesForCooldown: 3
+        # 放行口令；命中后跳过冷却拦截。
+        fullVerifyMarker: '# full-verify'
+        # 硬编码长休眠的判定阈值（毫秒）。
+        longSleepMs: 60000

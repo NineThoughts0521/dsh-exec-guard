@@ -1,0 +1,51 @@
+{
+  "name": "dsh-exec-guard",
+  "version": "0.1.0",
+  "description": "Execution guard for DeepSeek Harness: bounds background-job and sub-agent waits, surfaces silence telemetry, and keeps full test suites out of tight edit loops.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NineThoughts0521",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NineThoughts0521/dsh-exec-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NineThoughts0521/dsh-exec-guard/issues"
+  },
+  "homepage": "https://github.com/NineThoughts0521/dsh-exec-guard#readme",
+  "icon": "icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "agent-guard",
+    "tool-hooks",
+    "timeout",
+    "test-discipline"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-0 <0.3.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

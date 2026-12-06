@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Execution guard",
+    "description": "Bounds how long a single wait can block, tells you when a background job has gone silent or is writing to a file you cannot see, and keeps full test suites out of tight edit loops.",
+    "detail": "docs/DETAIL.md"
+  }
+}
