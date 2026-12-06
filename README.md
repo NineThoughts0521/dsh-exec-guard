@@ -2,29 +2,28 @@
 
 <img src="icon.svg" width="96" height="96" alt="dsh-exec-guard">
 
-# dsh-exec-guard
+<h1>dsh-exec-guard</h1>
 
-**Execution guard for DeepSeek Harness**
+<p><strong>Execution guard for DeepSeek Harness</strong><br>
+为 DeepSeek Harness 提供执行护栏 —— 管住「怎么等、等多久、什么时候不该重复跑测试」</p>
 
-为 DeepSeek Harness 提供执行护栏 —— 管住「怎么等、等多久、什么时候不该重复跑测试」
+<p>
+<a href="LICENSE"><img src="https://img.shields.io/github/license/NineThoughts0521/dsh-exec-guard?color=blue" alt="License"></a>
+<a href="https://github.com/NineThoughts0521/dsh-exec-guard/commits/main"><img src="https://img.shields.io/github/last-commit/NineThoughts0521/dsh-exec-guard" alt="Last commit"></a>
+<a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/dsh-%E2%89%A50.2.2%20%3C0.3.0-6f42c1" alt="dsh version"></a>
+<a href="https://nodejs.org"><img src="https://img.shields.io/badge/node-%E2%89%A524.9-339933" alt="node version"></a>
+<a href="test/exec-guard.test.mjs"><img src="https://img.shields.io/badge/tests-36%20passing-brightgreen" alt="tests"></a>
+</p>
 
-<br>
-
-[![License](https://img.shields.io/github/license/NineThoughts0521/dsh-exec-guard?color=blue)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/NineThoughts0521/dsh-exec-guard)](https://github.com/NineThoughts0521/dsh-exec-guard/commits/main)
-[![dsh](https://img.shields.io/badge/dsh-%E2%89%A50.2.2%20%3C0.3.0-6f42c1)](https://github.com/deepseek-ai/deepseek-harness)
-[![node](https://img.shields.io/badge/node-%E2%89%A524.9-339933)](https://nodejs.org)
-[![tests](https://img.shields.io/badge/tests-36%20passing-brightgreen)](test/exec-guard.test.mjs)
-
-<br>
-
-[**English**](#-english) · [**简体中文**](#-简体中文)
+<p><a href="#english"><strong>English</strong></a> · <a href="#zh"><strong>简体中文</strong></a></p>
 
 </div>
 
 ---
 
-## 🇬🇧 English
+<a id="english"></a>
+
+## English
 
 > Most of the time "the tool is slow" actually means "the agent is waiting".
 
@@ -111,7 +110,9 @@ Invalid values fall back to the default with a logged warning rather than failin
 
 ---
 
-## 🇨🇳 简体中文
+<a id="zh"></a>
+
+## 简体中文
 
 > 「工具很慢」这件事，大多数时候其实是「它在等」。
 
@@ -200,6 +201,6 @@ dsh plugin --profile <你的 profile> install github:NineThoughts0521/dsh-exec-g
 
 <div align="center">
 
-**MIT** · [LICENSE](LICENSE) · [详细说明](docs/DETAIL.md) · [问题反馈](https://github.com/NineThoughts0521/dsh-exec-guard/issues)
+<p><strong>MIT</strong> · <a href="LICENSE">LICENSE</a> · <a href="docs/DETAIL.md">详细说明</a> · <a href="https://github.com/NineThoughts0521/dsh-exec-guard/issues">问题反馈</a></p>
 
 </div>
