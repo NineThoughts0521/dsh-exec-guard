@@ -22,11 +22,15 @@ Two findings shaped the design:
 
 ## Install
 
+This is a standard DSH bundle package: `package.json` declares `dsh.bundle.patch`, and `cordis.patch.yml` mounts one row.
+
+**Plugins → Add plugin** and point it at a local checkout of this repository. That is the same path the bundle installer uses.
+
+From a shell, `dsh plugin` forwards to pnpm inside the profile directory, so the argument is a pnpm dependency spec:
+
 ```bash
 dsh plugin --profile <your-profile> install github:NineThoughts0521/dsh-exec-guard
 ```
-
-Or add the directory locally under **Plugins → Add plugin** and point it at the package folder. The bundle patch mounts one row; every threshold is editable in `cordis.patch.yml`.
 
 Requirements: DeepSeek Harness `>=0.2.2-0 <0.3.0-0`, Node.js 24.9+ (inherited from the Host).
 
